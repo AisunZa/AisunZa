@@ -74,6 +74,37 @@ The original thesis and subsequent research contain distinct implementations, ex
 
 ---
 
+### 03 — Independent Research Article (Under Review)
+
+**Confidence-Calibrated Sparse–Dense Matching for
+Historical Aerial Photogrammetry: Reference Recovery
+and SfM Evaluation**
+
+*Sole-author manuscript submitted to PFG – Journal of
+Photogrammetry, Remote Sensing and Geoinformation Science.*
+
+This research investigates the reliability of learned
+image correspondences in historical aerial photogrammetry,
+distinguishing geometric consistency, physical-reference
+recovery, and downstream structure-from-motion evaluation.
+
+Research components include:
+
+- Sparse and dense image feature matching
+- Confidence calibration and correspondence fusion
+- Robust epipolar geometry
+- Multiple-view geometry and structure from motion
+- Matcher-blind manual reference annotation
+- Statistical uncertainty and sensitivity analysis
+- Scientific reproducibility and experimental auditing
+
+**Publication status:** Under review; not yet accepted.
+
+Research materials are currently retained privately
+during the journal review process.
+
+---
+
 ## Scientific and Geospatial Engineering Projects
 
 | Project | Research or Engineering Focus | Methods and Technologies |
