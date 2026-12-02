@@ -103,6 +103,45 @@ Research components include:
 Research materials are currently retained privately
 during the journal review process.
 
+
+---
+
+### 04 — Independent Research Article (Submitted)
+
+**Testing AI-Generated Geodesy Code: An Exploratory Look
+at What 48 Programs Reveal About a Scientific Test Suite**
+
+*Sole-author manuscript submitted to Earth Science
+Informatics.*
+
+This research investigates the scientific reliability
+of AI-generated Python programs through a controlled
+WGS84 geodesic computation task.
+
+The study explores the distinction between successful
+software execution, numerical correctness, mathematical
+model validity, and scientific consistency.
+
+Research components include:
+
+- Scientific software testing and validation
+- Evaluation of AI-generated scientific code
+- WGS84 ellipsoidal geodesic computations
+- Numerical reference and tolerance-based testing
+- Metamorphic testing and scientific consistency relations
+- Deliberate mathematical fault-control experiments
+- GeographicLib, PROJ, and Vincenty geodesic comparisons
+- Docker-based exploratory evaluation
+- Research registration, provenance, and evidence auditing
+
+The exploratory study examines 48 saved AI-generated
+programs across 51 scientific test scenarios.
+
+**Publication status:** Submitted; awaiting review.
+
+Research materials are currently retained privately
+during the journal submission and review process.
+
 ---
 
 ## Scientific and Geospatial Engineering Projects
