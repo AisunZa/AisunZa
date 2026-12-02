@@ -19,6 +19,8 @@ Across these areas, I focus on developing practical computational solutions, eva
 - 🌍 **Interests:** Earth observation, remote sensing, spatial data quality, applied machine learning, and reliable AI evaluation.
 - 🌐 **Languages:** Persian, Turkish, and English.
 
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0005--0420--6510-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-0420-6510)
+
 ---
 
 ## Featured Academic Research
