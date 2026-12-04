@@ -113,8 +113,7 @@ during the journal review process.
 **Testing AI-Generated Geodesy Code: An Exploratory Look
 at What 48 Programs Reveal About a Scientific Test Suite**
 
-*Sole-author manuscript submitted to Earth Science
-Informatics.*
+*Sole-author manuscript submitted to Transactions in GIS.*
 
 This research investigates the scientific reliability
 of AI-generated Python programs through a controlled
